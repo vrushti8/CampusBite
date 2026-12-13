@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="orange_primary">#FFE76F32</color>
+    <color name="orange_primary_pressed">#FFC45A24</color>
+    <color name="orange_primary_disabled">#80E76F32</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_primary_disabled">#B3FFFFFF</color>
+    <color name="primary_container">#FFFFE4D6</color>
+    <color name="on_primary_container">#FF3D1E0C</color>
+
+    <color name="background">#FFFFF8F1</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="search_background">#FFFFFFFF</color>
+    <color name="icon_button_background">#FFFFF1E8</color>
+
+    <color name="text_primary">#FF263238</color>
+    <color name="text_secondary">#FF7B858C</color>
+    <color name="text_disabled">#80263238</color>
+
+    <color name="outline">#FFE4D8CC</color>
+    <color name="divider">#FFEDE4DB</color>
+
+    <color name="success">#FF1B5E20</color>
+    <color name="success_container">#FFE8F5E9</color>
+    <color name="error">#FFB3261E</color>
+    <color name="error_container">#FFF9DEDC</color>
+    <color name="on_error_container">#FF410E0B</color>
+
+    <color name="status_placed">#FF1565C0</color>
+    <color name="status_placed_container">#FFE3F2FD</color>
+    <color name="status_preparing">#FF6D4C41</color>
+    <color name="status_preparing_container">#FFEFEBE9</color>
+    <color name="status_ready">#FF1B5E20</color>
+    <color name="status_ready_container">#FFE8F5E9</color>
+    <color name="status_completed">#FF37474F</color>
+    <color name="status_completed_container">#FFECEFF1</color>
+
+    <color name="chip_selected">#FFE76F32</color>
+    <color name="chip_unselected">#FFFFFFFF</color>
+    <color name="scrim">#66000000</color>
+</resources>

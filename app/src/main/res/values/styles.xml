@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.CampusBite.ScreenTitle" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_screen_title</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.CampusBite.ItemName" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">@dimen/text_item_name</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.CampusBite.Price" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">@dimen/text_price</item>
+        <item name="android:textColor">@color/orange_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.CampusBite.Helper" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_helper</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.CampusBite.Status" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">@dimen/text_status</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.CampusBite.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/primary_button_text</item>
+        <item name="backgroundTint">@color/primary_button_background</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+    </style>
+
+    <style name="Widget.CampusBite.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/secondary_button_text</item>
+        <item name="strokeColor">@color/secondary_button_stroke</item>
+        <item name="cornerRadius">@dimen/button_corner_radius</item>
+    </style>
+
+    <style name="Widget.CampusBite.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.CampusBite.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/card_background</item>
+        <item name="elevation">@dimen/bottom_nav_elevation</item>
+        <item name="itemIconTint">@color/bottom_nav_item</item>
+        <item name="itemTextColor">@color/bottom_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.CampusBite.BottomNavigation.ActiveIndicator</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <style name="Widget.CampusBite.BottomNavigation.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/primary_container</item>
+    </style>
+
+    <style name="Widget.CampusBite.Chip.Category" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textColor">@color/category_chip_text</item>
+        <item name="chipBackgroundColor">@color/category_chip_background</item>
+        <item name="chipCornerRadius">@dimen/chip_corner_radius</item>
+        <item name="chipMinHeight">@dimen/chip_min_height</item>
+        <item name="chipStrokeColor">@color/category_chip_stroke</item>
+        <item name="chipStrokeWidth">@dimen/stroke_width</item>
+    </style>
+
+    <style name="Widget.CampusBite.StatusChip" parent="Widget.Material3.Chip.Assist">
+        <item name="android:clickable">false</item>
+        <item name="android:textAppearance">@style/TextAppearance.CampusBite.Status</item>
+        <item name="chipCornerRadius">@dimen/status_chip_corner_radius</item>
+        <item name="chipMinHeight">@dimen/status_chip_min_height</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="closeIconEnabled">false</item>
+    </style>
+
+    <style name="Widget.CampusBite.StatusChip.Placed" parent="Widget.CampusBite.StatusChip">
+        <item name="android:textColor">@color/status_placed</item>
+        <item name="chipBackgroundColor">@color/status_placed_container</item>
+    </style>
+
+    <style name="Widget.CampusBite.StatusChip.Preparing" parent="Widget.CampusBite.StatusChip">
+        <item name="android:textColor">@color/status_preparing</item>
+        <item name="chipBackgroundColor">@color/status_preparing_container</item>
+    </style>
+
+    <style name="Widget.CampusBite.StatusChip.Ready" parent="Widget.CampusBite.StatusChip">
+        <item name="android:textColor">@color/status_ready</item>
+        <item name="chipBackgroundColor">@color/status_ready_container</item>
+    </style>
+
+    <style name="Widget.CampusBite.StatusChip.Completed" parent="Widget.CampusBite.StatusChip">
+        <item name="android:textColor">@color/status_completed</item>
+        <item name="chipBackgroundColor">@color/status_completed_container</item>
+    </style>
+
+    <style name="CampusBiteOrderProgressStep">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+</resources>
